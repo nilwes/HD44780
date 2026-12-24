@@ -139,3 +139,8 @@ main:
         "e"
       else if it == 'é':
         "e"
+
+  // The full-width and the half-width Katakana must give the same result.
+  expect-bytes-equal
+    Hd44780.translate-to-rom-a-00 "ﾁﾁﾞｯﾂﾂﾞﾃﾃﾞﾜｦﾝｳﾞ"
+    Hd44780.translate-to-rom-a-00 "チヂッツヅテデワヲンヴ"
